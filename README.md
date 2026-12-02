@@ -3,13 +3,16 @@
 
 ## Challenges
 
-<h3>Google KickStarter</h3>
-<p align="left">
-  <a href="https://github.com/Ob1nic/kickstart-solutions" target="_blank" rel="noopener noreferrer">
+<div align="left">
+  <h3>Google KickStarter</h3>
+
+  <a href="https://github.com/Ob1nic/kickstart-solutions" target="_blank">
     <img src="https://custom-icon-badges.demolab.com/badge/-4285F4.svg?logo=google&logoColor=white" width="30">
     <img src="https://custom-icon-badges.demolab.com/badge/-53FC19.svg?logo=kickstarter&logoColor=white" width="30">
+    <span>← Click Here!</span>
   </a>
-</p>
+</div>
+
 <!--
 <h3>LeetCode, CodeWars and HackerRank</h3>
 <p align="left">
