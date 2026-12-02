@@ -5,8 +5,10 @@
 
 <h3>Google KickStarter</h3>
 <p align="left">
-  <img src="https://custom-icon-badges.demolab.com/badge/-4285F4.svg?logo=google&logoColor=white" width="30">
-  <img src="https://custom-icon-badges.demolab.com/badge/-53FC19.svg?logo=kickstarter&logoColor=white" width="30">
+  <a href="https://github.com/Ob1nic/kickstart-solutions" target="_blank" rel="noopener noreferrer">
+    <img src="https://custom-icon-badges.demolab.com/badge/-4285F4.svg?logo=google&logoColor=white" width="30">
+    <img src="https://custom-icon-badges.demolab.com/badge/-53FC19.svg?logo=kickstarter&logoColor=white" width="30">
+  </a>
 </p>
 <!--
 <h3>LeetCode, CodeWars and HackerRank</h3>
