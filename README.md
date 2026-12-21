@@ -38,8 +38,8 @@
       <br>
       <img src="https://custom-icon-badges.demolab.com/badge/React-20232a.svg?logo=react&logoColor=%2361DAFB">
       <img src="https://custom-icon-badges.demolab.com/badge/Vite-646CFF?logo=vite&logoColor=white">
-      <img src="https://custom-icon-badges.demolab.com/badge/Next.js-000000?logo=Next.js&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Electron-20232a?logo=electron&logoColor=white">
+      <img src="https://custom-icon-badges.demolab.com/badge/Next.js-000000?logo=Next.js&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Googleappsscript-4285F4?logo=googleappsscript&logoColor=white">
     </td>
   </tr>
@@ -78,7 +78,7 @@
     </td>
   </tr>
 </table>
-<!--
+
 <h3>Artificial Intelligence (Striving Fluency)</h3>
 <table>
   <tr>
@@ -94,7 +94,6 @@
     </td>
   </tr>
 </table>
--->
 
 <h3>Software and Tools</h3>
 <table>
