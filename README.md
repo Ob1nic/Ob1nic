@@ -104,9 +104,11 @@
     <td valign="middle">
       <img src="https://custom-icon-badges.demolab.com/badge/Windows-181717.svg?logo=windows&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Linux-FCC624.svg?logo=linux&logoColor=black">
+      <!--
       <img src="https://custom-icon-badges.demolab.com/badge/Zorin-15A6F0.svg?logo=zorin&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Ubuntu-E95420.svg?logo=ubuntu&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Archlinux-1793D1.svg?logo=archlinux&logoColor=white">
+      -->
       <img src="https://custom-icon-badges.demolab.com/badge/Tor-7D4698.svg?logo=torproject&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Nostr-fff.svg?logo=nostr-icon-white-transparent&logoColor=purple">
       <img src="https://custom-icon-badges.demolab.com/badge/Android-3DDC84.svg?logo=android&logoColor=white">
@@ -124,7 +126,7 @@
       <img src="https://custom-icon-badges.demolab.com/badge/Google%20Docs-4285F4.svg?logo=googledocs&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/OBS%20Studio-302E31.svg?logo=obsstudio&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Adobe-C70D2C.svg?logo=adobe&logoColor=white">
-      <img src="https://custom-icon-badges.demolab.com/badge/Figma-F24E1E.svg?logo=figma&logoColor=white">
+      <img src="https://custom-icon-badges.demolab.com/badge/Figma-302E31.svg?logo=figma&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/qBittorrent-2F67BA.svg?logo=qbittorrent&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/uTorrent-76B83F.svg?logo=utorrent&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Archicad-2D50A5.svg?logo=archicad&logoColor=white">
