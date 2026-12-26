@@ -79,7 +79,7 @@
   </tr>
 </table>
 
-<h3>Software and Tools</h3>
+<h3>Software, platforms and tools used in my workflow</h3>
 <table>
   <tr>
     <td valign="middle" width="70">
