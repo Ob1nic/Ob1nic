@@ -79,27 +79,6 @@
   </tr>
 </table>
 
-<h3>Artificial Intelligence (Studying)</h3>
-<table>
-  <tr>
-    <td valign="middle" width="70">
-      <img src="assets/rpg/1_lang_sword.jpg" width="60" height="60" alt="Web">
-    </td>
-    <td valign="middle">
-      <img src="https://img.shields.io/badge/ML,DL,RL,NLP,CV,LLMs,SLMs,RAG,GNNs-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Neural Networks-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Generative AI-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Foundation Models-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Multimodal AI-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Transformers-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Speech AI-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/AI Agents-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Multi Agent Systems-512BD4?logo=googlegemini&logoColor=white">
-      <img src="https://img.shields.io/badge/Predictive AI-512BD4?logo=googlegemini&logoColor=white">
-    </td>
-  </tr>
-</table>
-
 <h3>Software and Tools</h3>
 <table>
   <tr>
@@ -140,6 +119,27 @@
       <img src="https://custom-icon-badges.demolab.com/badge/SketchUp-005F9E.svg?logo=sketchup&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Enscape-FF9C42.svg?logo=enscape&logoColor=white">
       <img src="https://custom-icon-badges.demolab.com/badge/Blender-E87D0D.svg?logo=blender&logoColor=white">
+    </td>
+  </tr>
+</table>
+
+<h3>Artificial Intelligence (Studying)</h3>
+<table>
+  <tr>
+    <td valign="middle" width="70">
+      <img src="assets/rpg/1_lang_sword.jpg" width="60" height="60" alt="Web">
+    </td>
+    <td valign="middle">
+      <img src="https://img.shields.io/badge/ML,DL,RL,NLP,CV,LLMs,SLMs,RAG,GNNs-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Neural Networks-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Generative AI-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Foundation Models-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Multimodal AI-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Transformers-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Speech AI-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/AI Agents-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Multi Agent Systems-512BD4?logo=googlegemini&logoColor=white">
+      <img src="https://img.shields.io/badge/Predictive AI-512BD4?logo=googlegemini&logoColor=white">
     </td>
   </tr>
 </table>
